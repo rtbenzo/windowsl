@@ -1,0 +1,10 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.res
+build.log
+dist/
+.toolchain/
+scan-report.txt
